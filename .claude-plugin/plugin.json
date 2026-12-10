@@ -1,0 +1,50 @@
+{
+  "name": "mamba-integration-marketplace-presence-mapper",
+  "displayName": "Integration and Marketplace Presence Mapper",
+  "version": "1.0.2",
+  "description": "MCP server for Integration and Marketplace Presence Mapper. Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Workspace, and WordPress, with listing URL, installs, rating, and reviews. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/integration-marketplace-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "app-marketplace",
+    "integrations",
+    "hubspot",
+    "appexchange",
+    "shopify-apps",
+    "chrome-web-store",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/integration-marketplace-presence-mapper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-integration-marketplace-presence-mapper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-integration-marketplace-presence-mapper@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
