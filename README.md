@@ -4,7 +4,7 @@
 
 <a href="https://mcprush.com/to/integration-marketplace-presence-mapper-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/integration-marketplace-presence-mapper-mcp/card.svg" alt="Integration Marketplace Presence Mapper MCP server" /></a>
 
-An MCP server for the Mamba Labs Integration and Marketplace Presence Mapper actor on Apify. Give it a company domain. Each run checks ten app marketplaces and returns one row per company with the listings it found: listing URL, listing name, installs, rating, review count, and last update per marketplace.
+An MCP server for the Mamba Labs Integration and Marketplace Presence Mapper actor on Apify. Give it a company domain. Each run checks ten app marketplaces and returns one row per company with the listings it found: listing URL, listing name, installs, rating, review count, and last update per marketplace, plus `total_reviews`, `top_marketplace`, and `stale_listing_count` across them.
 
 ## What's Inside
 
