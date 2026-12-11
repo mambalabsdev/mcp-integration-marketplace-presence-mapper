@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Integration and Marketplace Presence Mapper actor on Apify. Give it a company domain. Each run checks ten app marketplaces and returns one row per company with the listings it found: listing URL, listing name, installs, rating, review count, and last update per marketplace, plus `total_reviews`, `top_marketplace`, and `stale_listing_count` across them.
 
+![Integration and Marketplace Presence Mapper output sample](docs/screenshots/integration-marketplace-presence-mapper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
