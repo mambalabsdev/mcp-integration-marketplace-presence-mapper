@@ -1,6 +1,6 @@
 {
   "name": "mcp-integration-marketplace-presence-mapper",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Integration and Marketplace Presence Mapper. Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp",
   "mcpServers": {
     "mcp-integration-marketplace-presence-mapper": {
